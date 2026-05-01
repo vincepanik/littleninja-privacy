@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Ninja - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 8px rgba(255, 107, 107, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #b0b0b0;
+            margin-bottom: 20px;
+        }
+
+        .language-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: 2px solid #ff6b6b;
+            background: transparent;
+            color: #ff6b6b;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background: #ff6b6b;
+            color: #1a1a2e;
+            font-weight: bold;
+        }
+
+        .lang-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #ff6b6b;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            color: #ff6b6b;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #ff9999;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #ffb3b3;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #d0d0d0;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #d0d0d0;
+        }
+
+        .highlight {
+            color: #ff9999;
+            font-weight: 500;
+        }
+
+        .contact-info {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+
+        .contact-info strong {
+            color: #ffb3b3;
+        }
+
+        a {
+            color: #ff9999;
+            text-decoration: none;
+            border-bottom: 1px solid #ff9999;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #ffb3b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #909090;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 107, 107, 0.2);
+            margin-top: 40px;
+        }
+
+        .updated-date {
+            font-size: 0.9rem;
+            color: #909090;
+            font-style: italic;
+        }
+
+        .coppa-badge {
+            display: inline-block;
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid #ff6b6b;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .logo {
+                font-size: 2rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            .language-toggle {
+                flex-wrap: wrap;
+            }
+
+            .lang-btn {
+                flex: 1;
+                min-width: 100px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                font-size: 0.95rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.3rem;
+            }
+
+            h2 {
+                font-size: 1.1rem;
+            }
+
+            section {
+                padding: 15px;
+                border-left-width: 3px;
+            }
+
+            .lang-btn {
+                font-size: 0.85rem;
+                padding: 6px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🥷 Little Ninja</div>
+            <div class="subtitle">Privacy Policy</div>
+            <div class="language-toggle">
+                <button class="lang-btn active" onclick="switchLanguage('en')">English</button>
+                <button class="lang-btn" onclick="switchLanguage('fr')">Français</button>
+            </div>
+        </header>
+
+        <!-- ENGLISH SECTION -->
+        <div id="en-content" class="content-section active">
+            <h1>Privacy Policy</h1>
+            <p class="updated-date">Last Updated: May 2026</p>
+
+            <section>
+                <h2>1. Overview</h2>
+                <p>Welcome to <span class="highlight">Little Ninja</span>, a single-player offline iOS game developed by Kevin Pacini. We are committed to protecting your privacy and ensuring you understand our data practices.</p>
+                <p><span class="highlight">The most important fact: We do not collect, store, or share any personal data.</span> Little Ninja is designed to be played entirely offline with no network connectivity required or used.</p>
+            </section>
+
+            <section>
+                <h2>2. What Data We Collect</h2>
+                <p><span class="highlight">We collect NO personal data whatsoever.</span> This includes:</p>
+                <ul>
+                    <li>No names, email addresses, or personal identifiers</li>
+                    <li>No location data</li>
+                    <li>No device identifiers or tracking cookies</li>
+                    <li>No analytics or usage tracking</li>
+                    <li>No IP addresses or network logs</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Local Data Storage</h2>
+                <p>Little Ninja uses only <span class="highlight">local device storage</span> (iOS UserDefaults) to save your game progress. This data:</p>
+                <ul>
+                    <li><span class="highlight">Stays only on your device</span> — it is never sent to our servers or any third parties</li>
+                    <li>Includes: your current score, game progress, and unlocked character skins</li>
+                    <li>Is completely under your control — you can delete it by uninstalling the game or clearing the app data</li>
+                    <li>Is not encrypted at rest but remains isolated within the app's private storage</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Network & Tracking</h2>
+                <ul>
+                    <li><span class="highlight">No internet connection is required</span> — Little Ninja works completely offline</li>
+                    <li>No analytics platforms (Google Analytics, Firebase, Amplitude, etc.)</li>
+                    <li>No advertising networks or ad SDKs</li>
+                    <li>No third-party tracking tools</li>
+                    <li>No crash reporting services that collect personal data</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. In-App Purchases & Payments</h2>
+                <p><span class="highlight">Little Ninja contains no in-app purchases, ads, or payment systems.</span> The game is completely free with no monetization of any kind.</p>
+            </section>
+
+            <section>
+                <h2>6. Children's Privacy (COPPA Compliance)</h2>
+                <p>Little Ninja is appropriate for all ages (4+). We are fully compliant with the Children's Online Privacy Protection Act (COPPA) and similar international children's privacy laws because:</p>
+                <ul>
+                    <li>We collect no personal information from anyone, including children</li>
+                    <li>We do not require account creation or login</li>
+                    <li>We do not use analytics or tracking of any kind</li>
+                    <li>We do not display ads or use advertising networks</li>
+                    <li>We do not share data with third parties</li>
+                    <li>All gameplay data remains only on the user's device</li>
+                </ul>
+                <div class="coppa-badge">✓ Fully COPPA Compliant — No data collection</div>
+            </section>
+
+            <section>
+                <h2>7. Third-Party Services</h2>
+                <p>Little Ninja does <span class="highlight">not integrate with any third-party services</span> that could access your data. The game uses only Apple's standard frameworks (SpriteKit, AVFoundation) for rendering and audio.</p>
+            </section>
+
+            <section>
+                <h2>8. Data Security</h2>
+                <p>Since we don't collect or transmit any personal data, there is no sensitive information at risk. Your game progress is protected by iOS's standard app sandboxing, which prevents other apps from accessing Little Ninja's data.</p>
+            </section>
+
+            <section>
+                <h2>9. Changes to This Policy</h2>
+                <p>If we make significant changes to this privacy policy, we will update the "Last Updated" date. We encourage you to review this policy periodically.</p>
+            </section>
+
+            <section>
+                <h2>10. Contact Us</h2>
+                <p>If you have any questions or concerns about this privacy policy or our data practices:</p>
+                <div class="contact-info">
+                    <p><strong>Developer:</strong> Kevin Pacini</p>
+                    <p><strong>Email:</strong> <a href="mailto:kevin.pacini@gmail.com">kevin.pacini@gmail.com</a></p>
+                    <p><strong>App:</strong> Little Ninja (iOS)</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Summary: Your Privacy is Protected</h2>
+                <p>✓ No personal data collection</p>
+                <p>✓ No tracking or analytics</p>
+                <p>✓ No ads or in-app purchases</p>
+                <p>✓ Completely offline</p>
+                <p>✓ Game progress saved locally only</p>
+                <p>✓ Safe for all ages</p>
+            </section>
+        </div>
+
+        <!-- FRENCH SECTION -->
+        <div id="fr-content" class="content-section">
+            <h1>Politique de Confidentialité</h1>
+            <p class="updated-date">Dernière mise à jour : Mai 2026</p>
+
+            <section>
+                <h2>1. Aperçu</h2>
+                <p>Bienvenue dans <span class="highlight">Little Ninja</span>, un jeu iOS solo hors ligne développé par Kevin Pacini. Nous nous engageons à protéger votre vie privée et à garantir que vous comprenez nos pratiques en matière de données.</p>
+                <p><span class="highlight">Le fait le plus important : nous ne collectons, ne stockons et ne partageons aucune donnée personnelle.</span> Little Ninja est conçu pour être joué entièrement hors ligne, sans nécessiter de connectivité réseau.</p>
+            </section>
+
+            <section>
+                <h2>2. Quelles Données Nous Collectons</h2>
+                <p><span class="highlight">Nous ne collectons AUCUNE donnée personnelle.</span> Cela inclut :</p>
+                <ul>
+                    <li>Pas de noms, d'adresses e-mail ou d'identifiants personnels</li>
+                    <li>Pas de données de localisation</li>
+                    <li>Pas d'identifiants d'appareil ou de cookies de suivi</li>
+                    <li>Pas d'analyses ou de suivi d'utilisation</li>
+                    <li>Pas d'adresses IP ou de journaux réseau</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Stockage de Données Locales</h2>
+                <p>Little Ninja utilise uniquement le <span class="highlight">stockage local sur l'appareil</span> (iOS UserDefaults) pour enregistrer votre progression de jeu. Ces données :</p>
+                <ul>
+                    <li><span class="highlight">Restent uniquement sur votre appareil</span> — elles ne sont jamais envoyées à nos serveurs ou à des tiers</li>
+                    <li>Incluent : votre score actuel, votre progression de jeu et les skins de personnages déverrouillés</li>
+                    <li>Sont entièrement sous votre contrôle — vous pouvez les supprimer en désinstallant le jeu ou en effaçant les données de l'application</li>
+                    <li>Ne sont pas chiffrées au repos mais restent isolées dans le stockage privé de l'application</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Réseau et Suivi</h2>
+                <ul>
+                    <li><span class="highlight">Aucune connexion Internet n'est requise</span> — Little Ninja fonctionne complètement hors ligne</li>
+                    <li>Pas de plateformes d'analyse (Google Analytics, Firebase, Amplitude, etc.)</li>
+                    <li>Pas de réseaux publicitaires ou de kits de développement d'annonces</li>
+                    <li>Aucun outil de suivi tiers</li>
+                    <li>Aucun service de signalement de plantages qui collectent des données personnelles</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Achats et Paiements In-App</h2>
+                <p><span class="highlight">Little Ninja ne contient pas d'achats in-app, de publicités ou de systèmes de paiement.</span> Le jeu est entièrement gratuit sans aucune monétisation.</p>
+            </section>
+
+            <section>
+                <h2>6. Confidentialité des Enfants (Conformité COPPA)</h2>
+                <p>Little Ninja convient à tous les âges (4+). Nous sommes entièrement conformes à la Loi sur la Protection de la Vie Privée des Enfants en Ligne (COPPA) et aux lois similaires de confidentialité des enfants à l'international car :</p>
+                <ul>
+                    <li>Nous ne collectons aucune information personnelle auprès de quiconque, y compris les enfants</li>
+                    <li>Nous ne nécessitons pas la création de compte ou de connexion</li>
+                    <li>Nous n'utilisons pas d'analyse ou de suivi</li>
+                    <li>Nous n'affichons pas de publicités ni n'utilisons de réseaux publicitaires</li>
+                    <li>Nous ne partageons pas les données avec des tiers</li>
+                    <li>Toutes les données de jeu restent uniquement sur l'appareil de l'utilisateur</li>
+                </ul>
+                <div class="coppa-badge">✓ Entièrement Conforme à COPPA — Aucune collecte de données</div>
+            </section>
+
+            <section>
+                <h2>7. Services Tiers</h2>
+                <p>Little Ninja ne s'intègre <span class="highlight">à aucun service tiers</span> qui pourrait accéder à vos données. Le jeu utilise uniquement les frameworks standard d'Apple (SpriteKit, AVFoundation) pour le rendu et l'audio.</p>
+            </section>
+
+            <section>
+                <h2>8. Sécurité des Données</h2>
+                <p>Comme nous ne collectons ni ne transmettons aucune donnée personnelle, il n'y a pas d'informations sensibles à risque. Votre progression de jeu est protégée par le bac à sable standard d'iOS, qui empêche d'autres applications d'accéder aux données de Little Ninja.</p>
+            </section>
+
+            <section>
+                <h2>9. Modifications de Cette Politique</h2>
+                <p>Si nous apportons des modifications importantes à cette politique de confidentialité, nous mettrons à jour la date « Dernière mise à jour ». Nous vous encourageons à consulter périodiquement cette politique.</p>
+            </section>
+
+            <section>
+                <h2>10. Nous Contacter</h2>
+                <p>Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité ou nos pratiques en matière de données :</p>
+                <div class="contact-info">
+                    <p><strong>Développeur :</strong> Kevin Pacini</p>
+                    <p><strong>Email :</strong> <a href="mailto:kevin.pacini@gmail.com">kevin.pacini@gmail.com</a></p>
+                    <p><strong>Application :</strong> Little Ninja (iOS)</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Résumé : Votre Vie Privée est Protégée</h2>
+                <p>✓ Aucune collecte de données personnelles</p>
+                <p>✓ Aucun suivi ou analyse</p>
+                <p>✓ Aucune publicité ni achat in-app</p>
+                <p>✓ Entièrement hors ligne</p>
+                <p>✓ Progression de jeu enregistrée localement uniquement</p>
+                <p>✓ Sûr pour tous les âges</p>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Kevin Pacini. All rights reserved. | Little Ninja - iOS Game</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            // Hide all content sections
+            document.getElementById('en-content').classList.remove('active');
+            document.getElementById('fr-content').classList.remove('active');
+
+            // Remove active class from all buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected language
+            document.getElementById(lang + '-content').classList.add('active');
+
+            // Mark button as active
+            event.target.classList.add('active');
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+        }
+    </script>
+</body>
+</html>
